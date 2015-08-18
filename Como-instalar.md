@@ -18,5 +18,5 @@ O modificamos el archivo `composer.json` agregando en el parámetro `require` la
 y actualizamos nuestras dependencias.
 
 ```bash
-composer update
+$ composer update
 ```
