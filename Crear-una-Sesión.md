@@ -5,7 +5,7 @@ Es requerido que por cada usuario exista una sesión distinta. Para lo que la ap
 Inicializar Sesión
 ------------------
 
-Para crear una sesión creamos un objecto `ajenjo` dentro del namespace `ajenjo`.
+Para crear una sesión creamos un objecto `ajenjo`.
 
 ```php
 use \ajenjo\ajenjo;
