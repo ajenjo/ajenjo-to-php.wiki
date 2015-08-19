@@ -2,4 +2,14 @@ Es requerido que por cada usuario exista una sesión distinta. Para lo que la ap
 
 ![Modelo, control de sesión.](./ajenjo-service.png)
 
-En nuestra Aplicación una ves definida 
+## Inicializar Sesión
+
+Para crear una sesión creamos un objecto `ajenjo` dentro del namespace `ajenjo`.
+
+```php
+use \ajenjo\ajenjo;
+
+$session = new ajenjo();
+```
+
+Esto generare de forma inmediata la sesión dentro del navegador del usuario.
