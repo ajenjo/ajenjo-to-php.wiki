@@ -12,4 +12,4 @@ use \ajenjo\ajenjo;
 $session = new ajenjo();
 ```
 
-Esto generare de forma inmediata la sesión dentro del navegador del usuario.
+Esto generare de forma inmediata la sesión dentro del navegador del usuario. Esta usa una cookie de nombre `b_session_ajenjo`.
