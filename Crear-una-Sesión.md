@@ -25,7 +25,7 @@ Y esta se puede acceder desde `$session->data_session->body` con todo el [estado
 Ejemplo:
 ```php
 $session = new \ajenjo\ajenjo();
-var_dump($session->data_session->body
+var_dump($session->data_session->body);
 ```
 
 Response
